@@ -44,4 +44,4 @@ Here are some ideas to get you started:
 - 💬 Ask me about Python, SQL, Data Analytics & Software Development
 - 📫 How to reach me: LinkedIn
 - 😄 Pronouns: He/Him
-- ⚡ Fun fact: Turning Data into Insights and Ideas into Code!
+- ⚡ Fun fact: Turning Data into Insights and Ideas into Code! 
